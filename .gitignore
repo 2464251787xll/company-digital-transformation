@@ -1,0 +1,39 @@
+# Python虚拟环境
+.venv/
+venv/
+env/
+
+# Python编译文件
+*.pyc
+__pycache__/
+
+# Jupyter Notebook
+*.ipynb
+
+# Excel临时文件
+~$*.xlsx
+
+# 日志文件
+*.log
+
+# IDE配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 安装错误日志
+install_error.txt
+
+# 其他临时文件
+*.tmp
+*.temp
